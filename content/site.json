@@ -1,0 +1,252 @@
+{
+  "name": "Signature d’Intérieurs",
+  "baseUrl": "https://www.signaturedinterieurs.fr",
+  "contact": {
+    "address": "36, rue de Penthièvre",
+    "city": "75008 Paris",
+    "phone": "06 18 92 93 93",
+    "phoneHref": "+33618929393",
+    "email": "contact@signaturedinterieurs.fr",
+    "instagram": "https://www.instagram.com/signaturedinterieurs/",
+    "instagramHandle": "@signaturedinterieurs",
+    "linkedin": "https://www.linkedin.com/in/signature-d-int%C3%A9rieurs-146770369/"
+  },
+  "nav": [
+    {
+      "href": "/realisations/",
+      "label": "Réalisations"
+    },
+    {
+      "href": "/la-maison/",
+      "label": "La Maison"
+    },
+    {
+      "href": "/savoir-faire/",
+      "label": "Savoir-faire"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact"
+    }
+  ],
+  "seo": {
+    "home": {
+      "title": "Architecte d’intérieur Paris 8 | Signature d’Intérieurs",
+      "description": "Je conçois et je réalise des appartements à Paris. Création et travaux dans la même équipe, un seul interlocuteur, un budget posé dès le premier rendez-vous."
+    },
+    "maison": {
+      "title": "Philippe Attia, la Maison | Signature d’Intérieurs",
+      "description": "Vingt-cinq ans d’immobilier parisien, puis une entreprise de travaux devenue maison d’architecture intérieure. Mon parcours, Montaigne, et mon équipe."
+    },
+    "savoirFaire": {
+      "title": "Rénovation d’appartement à Paris | Signature d’Intérieurs",
+      "description": "Deux heures pour poser le budget, un devis détaillé pièce par pièce, des travaux qui démarrent dès la signature. Comment je travaille, de la visite aux clés."
+    },
+    "realisations": {
+      "title": "Réalisations, appartements à Paris | Signature d’Intérieurs",
+      "description": "Montaigne, avenue Foch, avenue Victor Hugo : des appartements parisiens conçus et réalisés de A à Z, en pierre et en bois naturels."
+    },
+    "contact": {
+      "title": "Contact et showroom Paris 8 | Signature d’Intérieurs",
+      "description": "Showroom au 36 rue de Penthièvre, Paris 8ᵉ. Deux heures de rendez-vous pour savoir ce que votre budget permet."
+    }
+  },
+  "home": {
+    "headline": [
+      "Chaque personne vit différemment.",
+      "Je pars de là."
+    ],
+    "intro": "Je conçois et je réalise des appartements à Paris. De la première visite jusqu’aux clés, vous avez un seul interlocuteur : moi.",
+    "seamTitle": "Imaginé, puis livré",
+    "seamText": "Avenue Foch, le salon. Faites glisser la ligne : d’un côté le dessin d’avant travaux, de l’autre la pièce aujourd’hui.",
+    "materialsTitle": "La pierre et le bois",
+    "materialsText": "J’aime la pierre naturelle et le bois naturel, j’en mets un peu partout. Le bois, c’est ce qui donne de la chaleur à un appartement.",
+    "livingTitle": "Il y a des gens qui vivent dans leur salon. D’autres, dans leur cuisine.",
+    "livingText": "C’est la première chose dont on parle, avant les plans et avant les matières.",
+    "showroomTitle": "36, rue de Penthièvre",
+    "showroomText": "Mon showroom est dans le 8ᵉ. Il y a beaucoup de matières, beaucoup d’échantillons. C’est là que je complète le premier rendez-vous."
+  },
+  "maison": {
+    "headline": "Je suis un entrepreneur de l’architecture et du bâtiment.",
+    "metier": {
+      "title": "Mon métier",
+      "paragraphs": [
+        "Les gens qui ont les plus beaux restaurants ne sont pas forcément des cuisiniers. Ils ont une idée : une carte, un décor, une ambiance. Ensuite ils trouvent le cuisinier. Moi, c’est un peu pareil avec les appartements. J’ai la vision, et je m’entoure des bonnes personnes pour la réaliser."
+      ]
+    },
+    "parcours": {
+      "title": "Mon parcours",
+      "paragraphs": [
+        "Je viens de l’immobilier. Pendant vingt-cinq ans, j’ai visité des appartements à Paris, beaucoup d’appartements.",
+        "Il y a sept ou huit ans, j’ai monté une entreprise de travaux. Des travaux simples, au début. Et puis le bouche-à-oreille a commencé : « ma cousine veut refaire son appart, tu peux t’en occuper ? ». Je me suis vite rendu compte que les gens voulaient de la qualité. De belles matières, des appartements bien pensés, chaque mètre carré utilisé. Ça a toujours été mon truc. Alors j’ai fait entrer des architectes d’intérieur dans l’entreprise."
+      ]
+    },
+    "montaigne": {
+      "title": "Montaigne",
+      "paragraphs": [
+        "Il y a un projet qui a tout déclenché : Montaigne. Un des plus gros appartements refaits dans Paris. Le propriétaire m’a fait confiance de A à Z, c’était ma vision à 100 %.",
+        "Pendant quatre ou cinq ans, j’y ai emmené des gens pour leur montrer ce que je savais faire. Avant, je savais faire, mais ça ne se voyait pas. Après Montaigne, il y a eu l’avenue Victor Hugo, la rue de la Pompe, l’avenue Foch."
+      ]
+    },
+    "equipe": {
+      "title": "L’équipe",
+      "paragraphs": [
+        "Je travaille avec deux architectes d’intérieur diplômées. L’une a dix ans de métier, l’autre huit. Elles ont la même vision que moi, et ce sont elles qui sont avec vous au quotidien."
+      ]
+    },
+    "bouche": {
+      "title": "Le bouche-à-oreille",
+      "paragraphs": [
+        "Tous mes clients viennent du bouche-à-oreille. Aujourd’hui, il y a des gens qui m’appellent et qui me disent : « j’aime ton goût ». Ça me fait plaisir. Même si mon goût n’est pas figé, il s’adapte à chacun."
+      ],
+      "quote": "Un client en ramène trois, trois en ramènent neuf."
+    }
+  },
+  "savoirFaire": {
+    "headline": "La création et les travaux, chez moi, c’est la même équipe.",
+    "intro": [
+      "Normalement, un architecte monte un dossier complet. Ça prend du temps. Ensuite il lance des appels d’offres, poste par poste, et le temps de choisir les entreprises, les travaux commencent des mois plus tard.",
+      "Chez moi, tout est internalisé. Vous avez un seul interlocuteur et une seule facture. Tout passe par moi."
+    ],
+    "steps": [
+      {
+        "title": "Le premier rendez-vous",
+        "text": "Il dure à peu près deux heures. On parle de votre façon de vivre. Il y a des gens qui vivent dans leur salon et qui vont dans la chambre seulement pour dormir, d’autres c’est l’inverse. Une cuisine ouverte sur le salon, ou bien fermée. Pour moi, c’est la base de tout. Et on parle budget : je connais les prix par cœur, donc je vous dis tout de suite ce qui rentre et ce qui ne rentre pas."
+      },
+      {
+        "title": "Le devis",
+        "text": "Chaque pièce est détaillée avec son niveau de gamme. Dans une chambre : l’armoire, le bureau, le dressing, le lit sur mesure. La cuisine : stratifié, bois ou marbre. Les interrupteurs : du plastique standard ou du laiton type Meljac. On ne sait pas encore si le lit sera vert ou beige, mais on sait que ça rentre dans le budget. Si on décide en cours de route d’ajouter la clim, c’est un supplément, et vous le savez. Tout est carré."
+      },
+      {
+        "title": "Les travaux démarrent",
+        "text": "Le jour où on démolit, je n’ai pas besoin du plan du placard. On peut donc commencer juste après la signature, et la création avance pendant ce temps-là. Ça fait gagner plusieurs mois."
+      },
+      {
+        "title": "Le plan",
+        "text": "On fait plusieurs plans d’aménagement. Ensuite on se voit, on prend un morceau de l’un, un morceau de l’autre, jusqu’au plan parfait. Une fois qu’on a ce plan, tout le reste se déroule."
+      },
+      {
+        "title": "Les matières et le chantier",
+        "text": "Les matières, les plans techniques, le suivi du chantier. Honnêtement, vous n’avez pas besoin de vous mêler des plans techniques. On s’en occupe, jusqu’à la remise des clés."
+      }
+    ],
+    "materialsTitle": "Les matières",
+    "materialsText": "Je mets souvent la pierre naturelle et le bois naturel ensemble. Le bois, c’est ce qui réchauffe un appartement. Placards, dressings, lits : la menuiserie est faite sur mesure. Après, je m’adapte à chacun, mon univers n’est pas figé.",
+    "offers": [
+      {
+        "title": "Votre appartement",
+        "text": "La plupart de mes projets, ce sont des appartements où les gens vont vivre. C’est long, c’est une relation entre vous, une de mes architectes et moi. Mais ça reste beaucoup plus court que le schéma classique."
+      },
+      {
+        "title": "Votre investissement",
+        "text": "Je fais aussi des appartements clé en main pour des investisseurs, souvent pour de la location. Un prix fixe au mètre carré, tout compris. Là, on cherche le meilleur rendement de chaque surface."
+      }
+    ],
+    "doors": [
+      "La création",
+      "et les travaux"
+    ],
+    "doorsAfter": "chez moi, c’est la même équipe."
+  },
+  "realisations": {
+    "headline": "Des appartements à Paris, de la conception jusqu’aux clés."
+  },
+  "contactPage": {
+    "headline": "Le plus simple, c’est de m’appeler.",
+    "intro": "Le premier rendez-vous dure deux heures. On peut le faire au showroom, rue de Penthièvre : toutes les matières et les échantillons sont là.",
+    "form": {
+      "projectOptions": [
+        "Un appartement à vivre",
+        "Un investissement",
+        "Un local professionnel"
+      ],
+      "submit": "Envoyer",
+      "privacy": "Vos coordonnées servent seulement à vous rappeler.",
+      "confirmation": "Merci, c’est bien reçu. Je vous rappelle.",
+      "mailto": "Votre messagerie vient de s’ouvrir avec votre demande déjà écrite. Il reste à l’envoyer.",
+      "message": "Un mot sur votre projet, si vous voulez"
+    }
+  },
+  "materials": [
+    {
+      "name": "Noyer",
+      "project": "montaigne",
+      "photo": {
+        "file": "mon-boiserie",
+        "alt": "Panneaux de noyer, appartement Montaigne",
+        "width": 1733,
+        "height": 2600
+      }
+    },
+    {
+      "name": "Quartzite",
+      "project": "montaigne",
+      "photo": {
+        "file": "mon-quartzite",
+        "alt": "Quartzite rétroéclairé, appartement Montaigne",
+        "width": 1733,
+        "height": 2600
+      }
+    },
+    {
+      "name": "Onyx",
+      "project": "avenue-victor-hugo",
+      "photo": {
+        "file": "vh-onyx",
+        "alt": "Onyx rubané, appartement Victor Hugo",
+        "width": 1722,
+        "height": 2600
+      }
+    },
+    {
+      "name": "Granit noir",
+      "project": "avenue-victor-hugo",
+      "photo": {
+        "file": "vh-granit",
+        "alt": "Granit noir veiné dans un parquet, appartement Victor Hugo",
+        "width": 2600,
+        "height": 1722
+      }
+    },
+    {
+      "name": "Marbre vert",
+      "project": "avenue-victor-hugo",
+      "photo": {
+        "file": "vh-marbre",
+        "alt": "Vasque en marbre vert, appartement Victor Hugo",
+        "width": 2600,
+        "height": 1722
+      }
+    },
+    {
+      "name": "Travertin",
+      "project": "montaigne",
+      "photo": {
+        "file": "mon-travertin",
+        "alt": "Travertin strié, appartement Montaigne",
+        "width": 1733,
+        "height": 2600
+      }
+    },
+    {
+      "name": "Bois debout",
+      "project": "sablons",
+      "photo": {
+        "file": "sab-voile",
+        "alt": "Sol en bois debout et voilage en lin, appartement Sablons",
+        "width": 2600,
+        "height": 1722
+      }
+    },
+    {
+      "name": "Laiton",
+      "project": "montaigne",
+      "photo": {
+        "file": "mon-laiton",
+        "alt": "Prise en laiton sur noyer cannelé, appartement Montaigne",
+        "width": 1733,
+        "height": 2600
+      }
+    }
+  ]
+}

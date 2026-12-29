@@ -1,0 +1,62 @@
+{
+ "hero": {
+  "file": "mon-bain",
+  "alt": "Salle de bains de l’appartement Montaigne, granit noir veiné d’or et cadre en laiton",
+  "width": 2600,
+  "height": 1733
+ },
+ "stone": {
+  "file": "mon-quartzite",
+  "alt": "Quartzite rétroéclairé, veines dorées",
+  "width": 1733,
+  "height": 2600
+ },
+ "wood": {
+  "file": "mon-cannele",
+  "alt": "Noyer cannelé",
+  "width": 1733,
+  "height": 2600
+ },
+ "boiserie": {
+  "file": "mon-boiserie",
+  "alt": "Panneaux de noyer toute hauteur, appartement Montaigne",
+  "width": 1733,
+  "height": 2600
+ },
+ "couloir": {
+  "file": "foch-couloir",
+  "alt": "Enfilade de portes, avenue Foch",
+  "width": 1722,
+  "height": 2600
+ },
+ "jonction": {
+  "file": "sab-jonction",
+  "alt": "Jonction entre bois debout et marbre, appartement Sablons",
+  "width": 2600,
+  "height": 1722
+ },
+ "showroom": {
+  "file": "mon-travertin",
+  "alt": "Travertin strié et voilage en lin",
+  "width": 1733,
+  "height": 2600
+ },
+ "marbre": {
+  "file": "sab-marbre",
+  "alt": "Marbre brun veiné et voilage en lin, appartement Sablons",
+  "width": 2600,
+  "height": 1722
+ },
+ "enfilade": {
+  "file": "foch-enfilade",
+  "alt": "Enfilade de portes, avenue Foch",
+  "width": 2600,
+  "height": 1736
+ },
+ "atelier": {
+  "file": "foch-table",
+  "alt": "Table en travertin sous une suspension à arcs, avenue Foch",
+  "width": 1722,
+  "height": 2600
+ }
+}
