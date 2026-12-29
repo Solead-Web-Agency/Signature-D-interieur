@@ -38,7 +38,7 @@ export default function SavoirFaire() {
         </div>
       </Sliding>
 
-      <section className="night night--plan" aria-labelledby="steps">
+      <section className="night night--plan" data-bar="nuit" aria-labelledby="steps">
         <h2 id="steps">Comment je travaille</h2>
         <Plan steps={sf.steps} />
       </section>

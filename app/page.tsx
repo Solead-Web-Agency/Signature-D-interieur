@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       {/* Le mur est calé sur le cadre en laiton de la photo : le logo y reste accroché à toutes les tailles. */}
-      <section className="hero" aria-label="Signature d’Intérieurs, Paris">
+      <section className="hero" data-bar="clair" aria-label="Signature d’Intérieurs, Paris">
         <div className="hero__wall">
           <Picture photo={MEDIA.hero} priority className="hero__img" sizes="(max-aspect-ratio: 3/2) 150vh, 100vw" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -48,7 +48,7 @@ export default function Home() {
       </section>
 
       {pair && (
-        <section className="night" aria-labelledby="seam">
+        <section className="night" data-bar="nuit" aria-labelledby="seam">
           <div className="centered">
             <h2 id="seam">{h.seamTitle}</h2>
             <p>{h.seamText}</p>

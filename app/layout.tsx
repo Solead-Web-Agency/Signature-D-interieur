@@ -37,7 +37,8 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr">
+    // Des extensions de navigateur (Scribe…) ajoutent des attributs à <html> avant React : on ignore cet écart, sur cette balise seulement.
+    <html lang="fr" suppressHydrationWarning>
       <body>
         <a className="skip" href="#contenu">
           Aller au contenu

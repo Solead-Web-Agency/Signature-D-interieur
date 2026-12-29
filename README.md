@@ -7,6 +7,7 @@ Next.js 15 (App Router) exporté en statique.
 - Photos : `public/photos/<nom>.webp` (2600 px) et `<nom>-s.webp` (1300 px), toutes étalonnées avec les mêmes réglages.
 - Portes : `components/Doors.tsx` (accueil et « projet suivant ») ouvre un projet au défilement ; le champ `door` d'un projet vaut `arche` ou `droite`.
 - Passage d'une page à l'autre : `components/Passage.tsx`. La porte cliquée s'agrandit jusqu'à la page suivante. La photo d'entrée de chaque page est définie une seule fois dans `lib/content.ts` (`entranceOf`) : le menu, la transition et le haut de la page utilisent la même.
+- En-tête : toujours visible, il prend la couleur de la section qu'il survole (attribut `data-bar` sur la section, règles dans `lib/bar.ts`). Sur l'accueil, le logo du mur part au défilement et se fige dans l'en-tête.
 - Menu : `components/Header.tsx`. Réalisations : `components/Facade.tsx`. Fiche projet : `components/Visit.tsx`, photos et légendes dans `visit` (`content/projects.json`), dans l'ordre de la visite.
 - Savoir-faire : `Sliding.tsx` (les deux matières), `Plan.tsx` (le plan dessiné en SVG, une étape de texte = une étape du plan), `Samples.tsx` (liste `materials` dans `content/site.json`). Les textures du plan sont les fichiers `sol-*.webp`.
 - Si le visiteur a demandé moins de mouvement dans son système, tout est affiché sans animation.

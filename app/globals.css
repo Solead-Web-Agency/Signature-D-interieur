@@ -13,12 +13,12 @@
   --text: 'Jost', 'Futura', 'Century Gothic', sans-serif;
   --gutter: clamp(20px, 4vw, 72px);
   --space: clamp(96px, 15vw, 232px);
-  --bar: 112px; /* hauteur de l'en-tête */
+  --bar: 96px; /* hauteur de l'en-tête */
   --slow: cubic-bezier(0.22, 0.7, 0.16, 1);
   color-scheme: light;
 }
 
-@media (max-width: 860px) { :root { --bar: 84px; } }
+@media (max-width: 860px) { :root { --bar: 76px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--grege); }
@@ -80,11 +80,23 @@ h2 { font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.06; }
   height: var(--bar);
   padding: 0 var(--gutter);
   background: var(--grege);
-  transition: transform 0.7s var(--slow), background-color 0.5s, color 0.5s;
+  transition: background-color 0.45s, color 0.45s;
 }
-.header--away .header__bar { transform: translateY(-101%); }
-.header--bare .header__bar, .is-open .header__bar { background: transparent; }
-.header--over .header__bar { color: var(--grege); }
+/* Toujours visible, il prend la couleur de ce qu'il survole (voir lib/bar.ts). */
+.header--nuit .header__bar { background: var(--ink); color: var(--grege); }
+.header--photo .header__bar { background: transparent; color: var(--grege); }
+.header--clair .header__bar, .header--menu .header__bar { background: transparent; }
+.header__bar::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 -90%;
+  background: linear-gradient(rgba(20, 19, 16, 0.62), transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s;
+}
+.header--photo .header__bar::before { opacity: 1; }
 .header__toggle {
   justify-self: start;
   min-width: 60px;
@@ -101,12 +113,16 @@ h2 { font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.06; }
 .header__word { display: grid; height: 1.7em; overflow: hidden; }
 .header__word span { display: block; transition: transform 0.7s var(--slow); }
 .header__word[data-open] span { transform: translateY(-100%); }
-.header__logo { position: relative; display: block; transition: opacity 0.5s; }
+.header__slot { position: relative; }
+.header__logo { position: relative; display: block; }
 .header__logo img { width: auto; height: calc(var(--bar) * 0.73); transition: opacity 0.5s; }
 .header__logo .header__logo-light { position: absolute; inset: 0; opacity: 0; }
-.header--over .header__logo img { opacity: 0; }
-.header--over .header__logo .header__logo-light { opacity: 1; }
-.header--nologo .header__logo { opacity: 0; pointer-events: none; }
+:is(.header--photo, .header--nuit) .header__logo img { opacity: 0; }
+:is(.header--photo, .header--nuit) .header__logo .header__logo-light { opacity: 1; }
+/* Accueil : tant qu'on n'a pas bougé, le logo est celui du mur. */
+.header--home .header__logo { visibility: hidden; }
+.logo-parti .header--home .header__logo { visibility: visible; }
+.logo-parti .hero__logo { visibility: hidden; }
 .header__side { justify-self: end; padding: 9px 0; text-decoration: none; }
 .header__side:hover, .header__toggle:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
 .header__side--phone { display: none; }
@@ -129,7 +145,7 @@ h2 { font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.06; }
 }
 .is-open .menu { clip-path: inset(0); visibility: visible; transition-delay: 0s; transition-duration: 0.95s, 0s; }
 /* On arrive par une porte : le menu est déjà refermé derrière. */
-.is-passing .header:not(.is-open) .menu, .is-passing .header__bar { transition: none; }
+.is-passing .header:not(.is-open) .menu, .is-passing .header__bar, .is-passing .header__bar::before, .is-passing .header__logo img { transition: none; }
 .menu__door {
   --side: 36%;
   --t: 13.5vh;
@@ -444,14 +460,10 @@ h2 { font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.06; }
   content: '';
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(rgba(20, 19, 16, 0.42), transparent 20%),
-    linear-gradient(transparent 62%, rgba(20, 19, 16, 0.72));
+  background: linear-gradient(transparent 62%, rgba(20, 19, 16, 0.72));
 }
 .entrance--title::after {
-  background:
-    linear-gradient(rgba(20, 19, 16, 0.64), transparent 30%),
-    linear-gradient(transparent 30%, rgba(20, 19, 16, 0.78));
+  background: linear-gradient(transparent 30%, rgba(20, 19, 16, 0.78));
 }
 .entrance .door__foot { opacity: 1; }
 .entrance--title h1 {
@@ -537,7 +549,7 @@ h2 { font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.06; }
   }
   .walk:not(.is-live) .walk__stage { overflow-x: auto; }
   .is-live .walk__track { transform: translate3d(calc(var(--walk, 0px) * -1 * var(--p, 0)), 0, 0); will-change: transform; }
-  .walk .walk__item { --h: 78svh; width: calc(var(--h) * var(--r)); margin: 0; }
+  .walk .walk__item { --h: min(78svh, 100svh - var(--bar) - 100px); width: calc(var(--h) * var(--r)); margin: 0; }
   .walk .walk__item--wide { --h: 66svh; }
   .walk .walk__item--tall:nth-of-type(3n) { --h: 58svh; }
   .walk .walk__item figcaption { padding: 0; white-space: nowrap; }
@@ -664,7 +676,7 @@ h2 { font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.06; }
 [data-step='4'] .plan__things, [data-step='4'] .plan__names--now { transition-delay: 0.7s; }
 @media (max-width: 860px) {
   .plan { display: block; }
-  .plan__stage { z-index: 1; height: 48svh; margin: 0 calc(-1 * var(--gutter)); padding: 24px var(--gutter) 12px; background: var(--ink); }
+  .plan__stage { z-index: 1; top: var(--bar); height: 42svh; margin: 0 calc(-1 * var(--gutter)); padding: 8px var(--gutter) 12px; background: var(--ink); }
   .plan svg { max-height: 100%; }
   .plan__steps li { justify-content: flex-start; min-height: 46svh; padding: 32px 0 40px; }
   .plan__steps li:last-child { min-height: 0; }

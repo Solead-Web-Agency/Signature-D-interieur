@@ -37,7 +37,7 @@ export default async function ProjectPage({ params }: Params) {
 
   return (
     <article>
-      <header className="entrance entrance--project">
+      <header className="entrance entrance--project" data-bar="photo">
         <Picture photo={p.cover} tall={p.tall} priority className="cover" />
         <div className="door__foot">
           <h1 className="door__title">{p.title}</h1>
@@ -46,7 +46,7 @@ export default async function ProjectPage({ params }: Params) {
       </header>
 
       {p.pairs.length > 0 && (
-        <section className="night" aria-label="Avant travaux et après">
+        <section className="night" data-bar="nuit" aria-label="Avant travaux et après">
           <div className="centered centered--voice">{words}</div>
           {p.pairs.map((pair) => (
             <Seam key={pair.room} pair={pair} />

@@ -20,7 +20,7 @@ export default function Maison() {
   const m = SITE.maison;
   return (
     <article>
-      <header className="entrance entrance--title">
+      <header className="entrance entrance--title" data-bar="photo">
         <Picture photo={MEDIA.enfilade} tall={MEDIA.couloir} priority className="cover" />
         <h1>{m.headline}</h1>
       </header>

@@ -10,7 +10,7 @@ export default function Glow({ photo, children }: { photo: Photo; children: Reac
   const ref = useRef<HTMLElement>(null);
   useScrub(ref, (p, el) => el.style.setProperty('--p', smooth(clamp((p - 0.08) / 0.6)).toFixed(4)));
   return (
-    <section ref={ref} className="glow">
+    <section ref={ref} className="glow" data-bar="nuit">
       <div className="glow__stage">
         <div className="glow__text">{children}</div>
         <div className="glow__stone">

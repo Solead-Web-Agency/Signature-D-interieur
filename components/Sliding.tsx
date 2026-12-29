@@ -10,7 +10,7 @@ export default function Sliding({ photo, left, right, children }: { photo: Photo
   const ref = useRef<HTMLElement>(null);
   useScrub(ref, (p, el) => el.style.setProperty('--p', smooth(clamp((p - 0.04) / 0.72)).toFixed(4)));
   return (
-    <header ref={ref} className="sliding">
+    <header ref={ref} className="sliding" data-bar="coulisse">
       <div className="sliding__stage">
         <div className="sliding__behind">{children}</div>
         {[left, right].map((word, i) => (

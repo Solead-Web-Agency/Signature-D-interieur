@@ -4,7 +4,7 @@ import { SITE } from '../lib/content';
 export default function Footer() {
   const c = SITE.contact;
   return (
-    <footer className="footer">
+    <footer className="footer" data-bar="nuit">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="footer__logo" src="/brand/logo-grege.png" alt="Signature d’Intérieurs, Paris" width={1100} height={812} loading="lazy" />
       <nav className="footer__nav" aria-label="Pages du site">

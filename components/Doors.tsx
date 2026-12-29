@@ -69,7 +69,7 @@ export default function Doors({ projects, label }: { projects: Project[]; label?
   return (
     <div ref={root} className="doors">
       {projects.map((p) => (
-        <article key={p.slug} className={`door door--${p.door}`}>
+        <article key={p.slug} className={`door door--${p.door}`} data-bar="porte">
           <Link
             href={`/realisations/${p.slug}/`}
             className="door__stage"
